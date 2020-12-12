@@ -1,15 +1,20 @@
 ### TODO
-- Baseline構築
-- nyaggleを使ってみる
+- EDA
 
 ### 20201212
+Done
 - #1にてリポジトリ構築
 - dockerで計算環境構築
 
-わかったこと
+Know
 - setup.pyの動作
 - パッケージの大体の作り方
 - pytestの作成
 - dockerを一般ユーザで実行する方法
 - dockerコンテナとホストのユーザ名, グループ名の不一致を解消する方法
 - 一度やったことがあるので迷わず進められた
+
+Next
+- Baseline構築
+- Submit
+- nyaggleを使ってみる
