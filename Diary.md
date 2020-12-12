@@ -13,6 +13,8 @@ Know
 - dockerを一般ユーザで実行する方法
 - dockerコンテナとホストのユーザ名, グループ名の不一致を解消する方法
 - 一度やったことがあるので迷わず進められた
+- 一般ユーザ使っているとpip uninstallできないことがあるのでrootでattachしてuninstallする必要がある
+  docker exec -it --user root {コンテナ名} /bin/bash
 
 Next
 - Baseline構築
