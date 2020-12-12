@@ -15,7 +15,7 @@ Know
 - 一度やったことがあるので迷わず進められた
 - 一般ユーザ使っているとpip uninstallできないことがあるのでrootでattachしてuninstallする必要がある
   docker exec -it --user root {コンテナ名} /bin/bash
-- gsutilでgcsにアップロードするときの権限設定
+- gsutilでgcsにrsyncする方法と権限設定
   gcs側にgceのサービスアカウントでオブジェクト管理者ロール, gce側にgcsのフルアクセス(読み書きのみではエラーとなる)を付与
 
 Next
