@@ -1,11 +1,11 @@
 ### TODO
-- Baseline構築
-- Submit
 - nyaggleを使ってみる
-- GitLabCIのバッジ表示
 - EDA
 
 ### 20201213
+- GitLabCIのバッジ表示
+- Baseline構築
+- Submit
 
 ### 20201212
 Done
