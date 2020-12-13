@@ -1,11 +1,19 @@
 ### TODO
+- Baseline構築
+- Submit
 - nyaggleを使ってみる
 - EDA
 
 ### 20201213
+Done
+- GitHub ActionsでCI構築
 - GitLabCIのバッジ表示
-- Baseline構築
-- Submit
+
+News
+- CIの入れ方
+- バッジの表示方法
+- setup.cfgとtox.iniは同じ役割. どっちを使ってもいい. 
+  lintについてはcookiecutterのテンプレートに従いtox.iniに記載した. 
 
 ### 20201212
 Done
