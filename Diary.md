@@ -13,6 +13,7 @@ Done
   [Market Prediction: XGBoost with GPU (Fit in 1min)](https://www.kaggle.com/hamditarek/market-prediction-xgboost-with-gpu-fit-in-1min?scriptVersionId=48127254)のVer25を使う. LB6005
 - MacにPython3.7 & linterを入れる
   [参考記事](https://www.python.jp/install/macos/install_python.html)
+- localからの実行方法[How to install 'janestreet' module locally?](https://www.kaggle.com/c/jane-street-market-prediction/discussion/199214)
 
 ### 20201213
 Done
