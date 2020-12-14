@@ -15,6 +15,9 @@ Done
   [参考記事](https://www.python.jp/install/macos/install_python.html)
 - localからの実行方法[How to install 'janestreet' module locally?](https://www.kaggle.com/c/jane-street-market-prediction/discussion/199214)
 
+Problem
+- Code Competitionだったことが判明
+
 ### 20201213
 Done
 - GitHub ActionsでCI構築
