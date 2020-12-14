@@ -1,8 +1,10 @@
 ### TODO
-- Baseline構築
-- Submit
 - nyaggleを使ってみる
 - EDA
+
+### 20201214
+- Baseline構築
+- Submit
 
 ### 20201213
 Done
