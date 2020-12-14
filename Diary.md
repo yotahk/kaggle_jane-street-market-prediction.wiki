@@ -1,4 +1,5 @@
 ### TODO
+- Load raw & save processed data
 - nyaggleを使ってみる
 - EDA
 
