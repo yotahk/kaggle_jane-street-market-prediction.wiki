@@ -10,7 +10,7 @@ Done
 - Notebookをざっと確認
 - [EDA of day 0](https://www.kaggle.com/carlmcbrideellis/jane-street-eda-of-day-0-and-feature-importance) 超大作のEDA
 - Baseline構築開始
-  [Market Prediction: XGBoost with GPU (Fit in 1min)](https://www.kaggle.com/hamditarek/market-prediction-xgboost-with-gpu-fit-in-1min?scriptVersionId=48127254)のVer25を使う. LB:6005
+  [Market Prediction: XGBoost with GPU (Fit in 1min)](https://www.kaggle.com/hamditarek/market-prediction-xgboost-with-gpu-fit-in-1min?scriptVersionId=48127254)のVer25を使う. LB6005
 - MacにPython3.7 & linterを入れる
   [参考記事](https://www.python.jp/install/macos/install_python.html)
 
