@@ -1,4 +1,5 @@
 ### TODO
+- MacにPython3.7 & linterを入れる
 - Submit
 - Load raw & save processed data
 - nyaggleを使ってみる
