@@ -1,14 +1,15 @@
 ### TODO
+- Submit
 - Load raw & save processed data
 - nyaggleを使ってみる
 - EDA
 
 ### 20201214
 Done
+- Notebookをざっと確認
 - [EDA of day 0](https://www.kaggle.com/carlmcbrideellis/jane-street-eda-of-day-0-and-feature-importance) 超大作のEDA
-- Baseline構築
+- Baseline構築開始
   [Market Prediction: XGBoost with GPU (Fit in 1min)](https://www.kaggle.com/hamditarek/market-prediction-xgboost-with-gpu-fit-in-1min?scriptVersionId=48127254)のVer25を使う. LB:6005.582
-- Submit
 
 ### 20201213
 Done
