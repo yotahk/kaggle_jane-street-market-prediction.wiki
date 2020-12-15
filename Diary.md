@@ -5,6 +5,20 @@
 - EDA
 - NN系のモデルを使う[Jane Street: Neural Network Starter](https://www.kaggle.com/gogo827jz/jane-street-neural-network-starter) LB6876
 
+### 20201215
+Done
+- データセットを小さくする方法調査
+  [How to save time and memory with BIG Datasets](https://www.kaggle.com/chocozzz/how-to-save-time-and-memory-with-big-datasets/comments)
+  [How to Work with BIG Datasets on 16G RAM (+Dask)](https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask)
+  [14 Simple Tips to save RAM memory for 1+GB dataset](https://www.kaggle.com/pavansanagapati/14-simple-tips-to-save-ram-memory-for-1-gb-dataset)
+
+Know
+- 列を絞る
+- 行を絞る
+- 読み込み時にスキーマを指定する
+- カテゴリ値をintに変換する
+- stringを+で結合しない. プレースホルダを使う
+
 ### 20201214
 Done
 - Notebookをざっと確認
