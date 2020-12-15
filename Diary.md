@@ -8,9 +8,10 @@
 ### 20201215
 Done
 - データセットを小さくする方法調査
-  [How to save time and memory with BIG Datasets](https://www.kaggle.com/chocozzz/how-to-save-time-and-memory-with-big-datasets/comments)
-  [How to Work with BIG Datasets on 16G RAM (+Dask)](https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask)
-  [14 Simple Tips to save RAM memory for 1+GB dataset](https://www.kaggle.com/pavansanagapati/14-simple-tips-to-save-ram-memory-for-1-gb-dataset)
+  - [How to save time and memory with BIG Datasets](https://www.kaggle.com/chocozzz/how-to-save-time-and-memory-with-big-datasets/comments)
+  - [How to Work with BIG Datasets on 16G RAM (+Dask)](https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask)
+  - [14 Simple Tips to save RAM memory for 1+GB dataset](https://www.kaggle.com/pavansanagapati/14-simple-tips-to-save-ram-memory-for-1-gb-dataset)
+  - [Kaggleで戦いたい人のためのpandas実戦入門](https://naotaka1128.hatenadiary.jp/entry/pandas-start-guide)
 
 Know
 - 列を絞る
