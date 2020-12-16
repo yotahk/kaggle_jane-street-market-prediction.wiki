@@ -1,7 +1,7 @@
 ### TODO
-- Submit
 - Load raw & save processed data
 - nyaggleを使ってみる
+- CVをちゃんと作る
 - EDA
 - NN系のモデルを使う[Jane Street: Neural Network Starter](https://www.kaggle.com/gogo827jz/jane-street-neural-network-starter) LB6876
 
@@ -12,6 +12,7 @@ Done
   - [How to Work with BIG Datasets on 16G RAM (+Dask)](https://www.kaggle.com/yuliagm/how-to-work-with-big-datasets-on-16g-ram-dask)
   - [14 Simple Tips to save RAM memory for 1+GB dataset](https://www.kaggle.com/pavansanagapati/14-simple-tips-to-save-ram-memory-for-1-gb-dataset)
   - [Kaggleで戦いたい人のためのpandas実戦入門](https://naotaka1128.hatenadiary.jp/entry/pandas-start-guide)
+- Submit
 
 Know
 - 列を絞る
