@@ -5,6 +5,15 @@
 - EDA
 - NN系のモデルを使う[Jane Street: Neural Network Starter](https://www.kaggle.com/gogo827jz/jane-street-neural-network-starter) LB6876
 
+### 20201216
+Done
+- NN系のNBを探す
+- Discussionを読む
+
+News
+- Single NNでも7168超えするらしい
+- 良いCVの方法はまだ見つかっていないようだが[Jane Street: Neural Network Starter](https://www.kaggle.com/gogo827jz/jane-street-neural-network-starter)の人のCVは信頼できそう. 
+
 ### 20201215
 Done
 - データセットを小さくする方法調査
