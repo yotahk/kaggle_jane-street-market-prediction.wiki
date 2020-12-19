@@ -1,5 +1,6 @@
 ### TODO
 - Load raw & save processed data
+- Save model
 - nyaggleを使ってみる
 - CVをちゃんと作る
 - EDA
