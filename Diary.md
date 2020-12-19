@@ -1,10 +1,15 @@
-### TODO
+### Todo
 - Load raw & save processed data
-- Save model
+- モデル保存〜NBで読み込み
 - nyaggleを使ってみる
 - CVをちゃんと作る
 - EDA
 - NN系のモデルを使う[Jane Street: Neural Network Starter](https://www.kaggle.com/gogo827jz/jane-street-neural-network-starter) LB6876
+
+### 2201219
+Done
+
+News
 
 ### 20201216
 Done
@@ -14,6 +19,7 @@ Done
 News
 - Single NNでも7168超えするらしい
 - 良いCVの方法はまだ見つかっていないようだが[Jane Street: Neural Network Starter](https://www.kaggle.com/gogo827jz/jane-street-neural-network-starter)の人のCVは信頼できそう. 
+- メモリ16GBでもデータセットのボリュームを減らさないときつい
 
 ### 20201215
 Done
